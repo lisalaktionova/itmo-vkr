@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="525" viewBox="0 0 970 525"><defs><marker id="arrow" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 4.5L0 9Z" fill="#355570"/></marker><marker id="open" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5L1 9" fill="none" stroke="#355570" stroke-width="1.7"/></marker></defs>
+<rect x="0" y="0" width="970" height="525" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<circle cx="475" cy="19" r="8" fill="#142F49" stroke="#142F49" stroke-width="1.6"/>
+<path d="M475 27 L475 45" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="252.5" y="45.0" width="445" height="50" rx="15" fill="#F5F8FB" stroke="#355570" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="475" y="76.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">Записать фрагмент репетиции</text>
+<path d="M475 95 L475 118" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<polygon points="475,118.0 490.0,133 475,148.0 460.0,133" fill="#fff" stroke="#355570" stroke-width="2"/>
+<path d="M475 148 L475 174" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="252.5" y="174.0" width="445" height="50" rx="15" fill="#F5F8FB" stroke="#355570" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="475" y="205.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">Проследить движение руки в плеере</text>
+<path d="M475 224 L475 253" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<polygon points="475,253.0 490.0,268 475,283.0 460.0,268" fill="#fff" stroke="#355570" stroke-width="2"/>
+<path d="M460 268 L214 268 L214 316" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="244.625" y="246" width="148.75" height="20" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="319" y="261" text-anchor="middle" font-family="IBM Plex Sans" font-size="16" font-weight="400" fill="#425C72">[момент спорный]</text>
+<rect x="44.0" y="316.0" width="340" height="74" rx="15" fill="#FFF2E4" stroke="#95501B" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="214" y="348.2" text-anchor="middle" font-family="IBM Plex Sans" font-size="17.5" font-weight="400" fill="#142F49">Вернуться к фрагменту</text>
+<text x="214" y="369.7" text-anchor="middle" font-family="IBM Plex Sans" font-size="17.5" font-weight="400" fill="#142F49">и замедлить воспроизведение</text>
+<path d="M44 353 L20 353 L20 133 L460 133" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="63.8203125" y="111" width="232.359375" height="20" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="180" y="126" text-anchor="middle" font-family="IBM Plex Sans" font-size="16" font-weight="400" fill="#425C72">[нужен повторный просмотр]</text>
+<path d="M490 268 L724 268 L724 316" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="562.1171875" y="246" width="187.765625" height="20" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="656" y="261" text-anchor="middle" font-family="IBM Plex Sans" font-size="16" font-weight="400" fill="#425C72">[можно сделать вывод]</text>
+<rect x="536.0" y="316.0" width="376" height="74" rx="15" fill="#F5F8FB" stroke="#355570" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="724" y="348.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">Вручную записать таймкоды</text>
+<text x="724" y="370.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">и замечания</text>
+<path d="M724 390 L724 423 L475 423 L475 440" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="252.5" y="440.0" width="445" height="44" rx="15" fill="#F5F8FB" stroke="#355570" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="475" y="468.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">Обсудить фрагменты с группой</text>
+<path d="M475 484 L475 499" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<circle cx="475" cy="510" r="11" fill="#FFFFFF" stroke="#142F49" stroke-width="2.4"/>
+<circle cx="475" cy="510" r="6" fill="#142F49" stroke="#142F49" stroke-width="1.6"/>
+</svg>

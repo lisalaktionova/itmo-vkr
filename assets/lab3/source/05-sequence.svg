@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="987" viewBox="0 0 1160 987"><defs><marker id="arrow" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 4.5L0 9Z" fill="#355570"/></marker><marker id="open" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5L1 9" fill="none" stroke="#355570" stroke-width="1.7"/></marker></defs>
+<rect x="0" y="0" width="1160" height="987" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<rect x="12.5" y="10" width="141" height="49" rx="5" fill="#EDF5FA" stroke="#1F5985" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="83" y="41" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="700" fill="#142F49">Клиент</text>
+<path d="M83 59 L83 973" fill="none" stroke="#7190A8" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5" />
+<rect x="174.5" y="10" width="141" height="49" rx="5" fill="#EDF5FA" stroke="#1F5985" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="245" y="41" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="700" fill="#142F49">Веб-API</text>
+<path d="M245 59 L245 973" fill="none" stroke="#7190A8" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5" />
+<rect x="386.5" y="10" width="141" height="49" rx="5" fill="#E4F4EF" stroke="#056B61" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="457" y="41" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="700" fill="#142F49">PostgreSQL</text>
+<path d="M457 59 L457 973" fill="none" stroke="#7190A8" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5" />
+<rect x="597.5" y="10" width="141" height="49" rx="5" fill="#EDF5FA" stroke="#1F5985" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="668" y="41" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="700" fill="#142F49">Диспетчер</text>
+<path d="M668 59 L668 973" fill="none" stroke="#7190A8" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5" />
+<rect x="796.5" y="10" width="145" height="49" rx="5" fill="#E4F4EF" stroke="#056B61" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="869" y="41" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="700" fill="#142F49">RabbitMQ</text>
+<path d="M869 59 L869 973" fill="none" stroke="#7190A8" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5" />
+<rect x="1002.5" y="10" width="141" height="49" rx="5" fill="#EDF5FA" stroke="#1F5985" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="1073" y="41" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="700" fill="#142F49">Обработчик</text>
+<path d="M1073 59 L1073 973" fill="none" stroke="#7190A8" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5" />
+<path d="M83 97 L245 97" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="111.75" y="74.5" width="104.5" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="164.0" y="90" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">1. Отправка</text>
+<rect x="126" y="110" width="493" height="38" rx="6" fill="#F5F8FB" stroke="#C3D2DC" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="372.5" y="134.61" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">Веб-API проверяет владельца, интервал и запись в S3</text>
+<path d="M245 183 L457 183" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="289.875" y="160.5" width="122.25" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="351.0" y="176" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">2. job + outbox</text>
+<path d="M457 216 L245 216" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<rect x="312.7890625" y="193.5" width="76.421875" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="351.0" y="209" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">COMMIT</text>
+<path d="M245 247 L83 247" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<rect x="102.78125" y="224.5" width="122.4375" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="164.0" y="240" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">3. 202 и job_id</text>
+<path d="M668 278 L457 278" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="493.3515625" y="255.5" width="138.296875" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="562.5" y="271" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">4. Читать outbox</text>
+<path d="M457 308 L668 308" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<rect x="485.5625" y="285.5" width="153.875" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="562.5" y="301" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">ID и ключ объекта</text>
+<path d="M668 341 L869 341" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#open)"/>
+<rect x="706.3046875" y="318.5" width="124.390625" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="768.5" y="334" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">5. Публикация</text>
+<path d="M869 374 L668 374" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<rect x="699.625" y="351.5" width="137.75" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="768.5" y="367" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">Подтверждение</text>
+<path d="M668 407 L457 407" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="482.0234375" y="384.5" width="160.953125" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="562.5" y="400" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">6. Записать sent_at</text>
+<path d="M869 440 L1073 440" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#open)"/>
+<rect x="919.4609375" y="417.5" width="103.078125" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="971.0" y="433" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">7. Доставка</text>
+<path d="M1073 474 L457 474" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="554.5078125" y="451.5" width="420.984375" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="765.0" y="467" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">8. Проверить статус и запросить право на обработку</text>
+<rect x="355" y="491" width="790" height="333" rx="0" fill="none" stroke="#355570" stroke-width="1.4" stroke-dasharray="none"/>
+<rect x="355" y="491" width="53" height="28" rx="0" fill="#FFFFFF" stroke="#355570" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="381" y="511" text-anchor="middle" font-family="IBM Plex Sans" font-size="16" font-weight="700" fill="#142F49">alt</text>
+<rect x="412" y="494" width="223" height="25" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="420" y="513" text-anchor="start" font-family="IBM Plex Sans" font-size="16.5" font-weight="700" fill="#1F5985">[попытка разрешена]</text>
+<path d="M457 548 L1073 548" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<rect x="613.0546875" y="525.5" width="303.890625" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="765.0" y="541" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">9. Номер попытки и срок её действия</text>
+<rect x="661" y="559" width="449" height="37" rx="6" fill="#E4F4EF" stroke="#056B61" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="885.5" y="583.11" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">Прочитать видео и получить траектории</text>
+<path d="M1073 630 L457 630" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="531.3984375" y="607.5" width="467.203125" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="765.0" y="623" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">10. Отчёт, точки, оценки и SUCCEEDED одной транзакцией</text>
+<path d="M457 661 L1073 661" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<rect x="726.7890625" y="638.5" width="76.421875" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="765.0" y="654" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">COMMIT</text>
+<path d="M1073 693 L869 693" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#open)"/>
+<rect x="935.3828125" y="670.5" width="71.234375" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="971.0" y="686" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">11. ACK</text>
+<path d="M355 709 L1145 709" fill="none" stroke="#355570" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="7 5" />
+<rect x="367" y="715" width="480" height="24" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="373" y="734" text-anchor="start" font-family="IBM Plex Sans" font-size="16.5" font-weight="700" fill="#1F5985">[повторная доставка после фиксации результата]</text>
+<path d="M457 772 L1073 772" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<rect x="650.1015625" y="749.5" width="229.796875" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="765.0" y="765" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">12. Задание уже завершено</text>
+<path d="M1073 805 L869 805" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#open)"/>
+<rect x="891.09375" y="782.5" width="159.8125" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="971.0" y="798" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">13. ACK без записи</text>
+<path d="M83 861 L245 861" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="99.296875" y="838.5" width="129.40625" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="164.0" y="854" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">14. Отчёт по ID</text>
+<path d="M245 894 L457 894" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="275.90625" y="871.5" width="150.1875" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="351.0" y="887" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">15. ID и владелец</text>
+<path d="M457 927 L245 927" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<rect x="286.984375" y="904.5" width="128.03125" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="351.0" y="920" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">Данные отчёта</text>
+<path d="M245 960 L83 960" fill="none" stroke="#355570" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<rect x="121.3671875" y="937.5" width="85.265625" height="20.5" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="164.0" y="953" text-anchor="middle" font-family="IBM Plex Sans" font-size="16.5" font-weight="400" fill="#142F49">16. Отчёт</text>
+</svg>

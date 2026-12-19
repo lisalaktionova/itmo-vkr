@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="687" viewBox="0 0 970 687"><defs><marker id="arrow" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 4.5L0 9Z" fill="#355570"/></marker><marker id="open" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5L1 9" fill="none" stroke="#355570" stroke-width="1.7"/></marker></defs>
+<rect x="0" y="0" width="970" height="687" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<circle cx="480" cy="18" r="8" fill="#142F49" stroke="#142F49" stroke-width="1.6"/>
+<path d="M480 26 L480 43" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="245.0" y="43.0" width="470" height="50" rx="15" fill="#F5F8FB" stroke="#355570" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="480" y="74.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">Записать фрагмент репетиции</text>
+<path d="M480 93 L480 110" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<polygon points="480,110.0 495.0,125 480,140.0 465.0,125" fill="#fff" stroke="#355570" stroke-width="2"/>
+<path d="M480 140 L480 159" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="239.5" y="159.0" width="481" height="58" rx="15" fill="#EDF5FA" stroke="#1F5985" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="480" y="183.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">Выбрать интервал и людей,</text>
+<text x="480" y="205.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">для группы указать опору</text>
+<path d="M480 217 L480 243" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<polygon points="480,243.0 495.0,258 480,273.0 465.0,258" fill="#fff" stroke="#355570" stroke-width="2"/>
+<path d="M465 258 L114 258 L114 220" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="242.9296875" y="236" width="128.140625" height="20" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="307" y="251" text-anchor="middle" font-family="IBM Plex Sans" font-size="16" font-weight="400" fill="#425C72">[ошибка ввода]</text>
+<rect x="13.5" y="166.0" width="201" height="54" rx="15" fill="#FFF2E4" stroke="#95501B" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="114" y="188.28" text-anchor="middle" font-family="IBM Plex Sans" font-size="17" font-weight="400" fill="#142F49">Исправить</text>
+<text x="114" y="209.28" text-anchor="middle" font-family="IBM Plex Sans" font-size="17" font-weight="400" fill="#142F49">параметры</text>
+<path d="M114 166 L114 125 L465 125" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<path d="M480 273 L480 310" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="513.6953125" y="277" width="150.609375" height="20" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="589" y="292" text-anchor="middle" font-family="IBM Plex Sans" font-size="16" font-weight="400" fill="#425C72">[задание принято]</text>
+<rect x="226.0" y="310.0" width="508" height="58" rx="15" fill="#E4F4EF" stroke="#056B61" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="480" y="334.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">Получить ID и следить за статусом</text>
+<text x="480" y="356.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">анализа движения</text>
+<path d="M480 368 L480 394" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<polygon points="480,394.0 495.0,409 480,424.0 465.0,409" fill="#fff" stroke="#355570" stroke-width="2"/>
+<path d="M465 409 L206 409 L206 448" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="247.0859375" y="387" width="99.828125" height="20" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="297" y="402" text-anchor="middle" font-family="IBM Plex Sans" font-size="16" font-weight="400" fill="#425C72">[есть отчёт]</text>
+<rect x="25.5" y="448.0" width="361" height="62" rx="15" fill="#E4F4EF" stroke="#056B61" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="206" y="474.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">Открыть график и сверить</text>
+<text x="206" y="496.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">отметки с видео</text>
+<path d="M495 409 L755 409 L755 448" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="524.734375" y="387" width="254.53125" height="20" rx="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" stroke-dasharray="none"/>
+<text x="652" y="402" text-anchor="middle" font-family="IBM Plex Sans" font-size="16" font-weight="400" fill="#425C72">[задание завершено с ошибкой]</text>
+<rect x="568.5" y="448.0" width="373" height="62" rx="15" fill="#FFF2E4" stroke="#95501B" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="755" y="474.28" text-anchor="middle" font-family="IBM Plex Sans" font-size="17" font-weight="400" fill="#142F49">Прочитать причину ошибки</text>
+<text x="755" y="495.28" text-anchor="middle" font-family="IBM Plex Sans" font-size="17" font-weight="400" fill="#142F49">и решить, нужна ли новая заявка</text>
+<path d="M755 510 L755 544" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<circle cx="755" cy="555" r="11" fill="#FFFFFF" stroke="#142F49" stroke-width="2.4"/>
+<circle cx="755" cy="555" r="6" fill="#142F49" stroke="#142F49" stroke-width="1.6"/>
+<path d="M206 510 L206 558" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="19.5" y="558.0" width="373" height="56" rx="15" fill="#F5F8FB" stroke="#355570" stroke-width="1.8" stroke-dasharray="none"/>
+<text x="206" y="592.12" text-anchor="middle" font-family="IBM Plex Sans" font-size="18" font-weight="400" fill="#142F49">Обсудить фрагменты с группой</text>
+<path d="M206 614 L206 642" fill="none" stroke="#355570" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<circle cx="206" cy="653" r="11" fill="#FFFFFF" stroke="#142F49" stroke-width="2.4"/>
+<circle cx="206" cy="653" r="6" fill="#142F49" stroke="#142F49" stroke-width="1.6"/>
+</svg>
